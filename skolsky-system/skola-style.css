@@ -1,0 +1,146 @@
+* {
+    font-family: Arial, sans-serif;
+}
+
+div {
+    margin: 0;
+    padding: 0;
+}
+
+.hlavicka {
+    margin: 0 0 0 2px;
+    background-color: #f2f2f2;
+    min-width: 900px;
+    .logo {
+        width: 100px;
+    }
+    .nadpis {
+        font-size: 50px;
+        font-weight: 900;
+        vertical-align: bottom;
+    }
+}
+
+table tr:nth-child(even) {
+    background-color: #bbbbbb;
+}
+
+table tr:nth-child(odd) {
+    background-color: #f2f2f2;
+}
+
+nav {
+    margin: 0 0 0 2px;
+    font-size: 25px;
+    padding-top: 3px;
+    a {
+        padding: 0px 40px;
+        color: black;
+        text-decoration: none;
+    }
+}
+
+.navTriedy {
+    background-color: #f6944e;
+    font-weight: bold;
+    color: white;
+}
+
+.triedy {
+    empty-cells: show;
+    border-collapse: collapse;
+    caption-side: bottom;
+    min-width: 900px;
+    th, td {
+        border: 2px solid white;
+        padding: 10px;
+        height: 30px;
+        font-size: 20px;
+    }
+    th {
+        background-color: #f6944e;
+        color: white;
+        font-weight: bold;
+    }
+    caption {
+        font-size: 25px;
+        text-align: right;
+        background-color: lightgray;
+        height: 30px;
+        padding: 5px;
+    }
+}
+
+.navPredmety {
+    background-color: #7e60a6;
+    font-weight: bold;
+    color: white;
+}
+
+.predmety {
+    empty-cells: show;
+    border-collapse: collapse;
+    caption-side: bottom;
+    min-width: 900px;
+    th, td {
+        border: 2px solid white;
+        padding: 10px;
+        height: 30px;
+        font-size: 20px;
+    }
+    th {
+        background-color: #7e60a6;
+        color: white;
+        font-weight: bold;
+    }
+    td a {
+        color: black;
+    }
+    caption {
+        font-size: 25px;
+        text-align: right;
+        background-color: lightgray;
+        height: 30px;
+        padding: 5px;
+    }
+}
+
+.navSkupiny {
+    background-color: #ef5756;
+    font-weight: bold;
+    color: white;
+}
+
+.skupiny {
+    empty-cells: show;
+    border-collapse: collapse;
+    caption-side: bottom;
+    min-width: 900px;
+    th, td {
+        border: 2px solid white;
+        padding: 10px;
+        height: 30px;
+        font-size: 20px;
+    }
+    th {
+        background-color: #ef5756;
+        color: white;
+        font-weight: bold;
+    }
+    td a {
+        color: black;
+    }
+    caption {
+        font-size: 25px;
+        text-align: right;
+        background-color: lightgray;
+        height: 30px;
+        padding: 5px;
+    }
+}
+
+.strany {
+    text-align: right;
+    text-decoration: none;
+    color: white;
+}
